@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="500" viewBox="0 0 900 500" role="img" aria-labelledby="title desc">
+<title id="title">Synthetic model metric comparison</title>
+<desc id="desc">Accuracy and Macro-F1 for a fabricated demonstration dataset. Not original project results.</desc>
+<rect width="900" height="500" fill="#ffffff"/>
+<text x="50" y="52" font-family="Segoe UI, Arial, sans-serif" font-size="26" font-weight="700" fill="#17364f">Synthetic Prediction Metrics</text>
+<text x="50" y="82" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#65727d">Demonstration data only - not original project results</text>
+<line x1="100" y1="405" x2="820" y2="405" stroke="#cbd5df"/>
+<line x1="100" y1="125" x2="100" y2="405" stroke="#cbd5df"/>
+<line x1="100" y1="405" x2="820" y2="405" stroke="#edf1f4"/>
+<text x="88" y="410" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#65727d">0</text>
+<line x1="100" y1="349" x2="820" y2="349" stroke="#edf1f4"/>
+<text x="88" y="354" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#65727d">0.2</text>
+<line x1="100" y1="293" x2="820" y2="293" stroke="#edf1f4"/>
+<text x="88" y="298" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#65727d">0.4</text>
+<line x1="100" y1="237" x2="820" y2="237" stroke="#edf1f4"/>
+<text x="88" y="242" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#65727d">0.6</text>
+<line x1="100" y1="181" x2="820" y2="181" stroke="#edf1f4"/>
+<text x="88" y="186" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#65727d">0.8</text>
+<line x1="100" y1="125" x2="820" y2="125" stroke="#edf1f4"/>
+<text x="88" y="130" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#65727d">1</text>
+<rect x="155" y="156.111111111111" width="48" height="248.888888888889" rx="3" fill="#1d5f78"/>
+<text x="179" y="148.111111111111" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#243746">88.9%</text>
+<rect x="217" y="157" width="48" height="248" rx="3" fill="#d9824b"/>
+<text x="241" y="149" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#243746">88.6%</text>
+<text x="210" y="435" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#243746">decision tree</text>
+<rect x="395" y="162.333333333333" width="48" height="242.666666666667" rx="3" fill="#1d5f78"/>
+<text x="419" y="154.333333333333" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#243746">86.7%</text>
+<rect x="457" y="162.333333333333" width="48" height="242.666666666667" rx="3" fill="#d9824b"/>
+<text x="481" y="154.333333333333" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#243746">86.7%</text>
+<text x="450" y="435" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#243746">random forest</text>
+<rect x="635" y="143.666666666667" width="48" height="261.333333333333" rx="3" fill="#1d5f78"/>
+<text x="659" y="135.666666666667" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#243746">93.3%</text>
+<rect x="697" y="143.855218855219" width="48" height="261.144781144781" rx="3" fill="#d9824b"/>
+<text x="721" y="135.855218855219" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#243746">93.3%</text>
+<text x="690" y="435" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#243746">xgboost</text>
+<rect x="610" y="445" width="14" height="14" fill="#1d5f78"/><text x="632" y="457" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#4d5c68">Accuracy</text>
+<rect x="715" y="445" width="14" height="14" fill="#d9824b"/><text x="737" y="457" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#4d5c68">Macro-F1</text>
+</svg>
