@@ -3,231 +3,128 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>张艺璇｜实习作品集</title>
-  <meta name="description" content="软件测试、IT实施支持与数据分析助理实习作品集">
+  <title>张艺璇｜项目作品集</title>
+  <meta name="description" content="张艺璇的物联网、网络流量解析、Python异步开发与软件工程项目作品集">
   <style>
-:root {
-  --navy: #17364f;
-  --navy-deep: #10293e;
-  --teal: #147a88;
-  --teal-soft: #dff1f3;
-  --ink: #17212b;
-  --muted: #5a6671;
-  --line: #d9e1e7;
-  --paper: #f5f7f8;
-  --white: #ffffff;
-}
-
-* { box-sizing: border-box; }
-html { scroll-behavior: smooth; }
-body {
-  margin: 0;
-  color: var(--ink);
-  background: var(--white);
-  font-family: "Segoe UI", "Microsoft YaHei", "PingFang SC", sans-serif;
-  line-height: 1.65;
-}
-a { color: inherit; text-decoration: none; }
-.container { width: min(1120px, calc(100% - 40px)); margin: 0 auto; }
-
-.hero {
-  min-height: 680px;
-  color: white;
-  background:
-    radial-gradient(circle at 82% 16%, rgba(57, 181, 196, .32), transparent 31%),
-    linear-gradient(135deg, var(--navy-deep), var(--navy) 60%, #1d4e68);
-}
-.nav { display: flex; justify-content: space-between; align-items: center; padding: 28px 0; }
-.brand { font-weight: 800; letter-spacing: .18em; font-size: 13px; }
-.nav-links { display: flex; gap: 28px; color: rgba(255,255,255,.78); font-size: 14px; }
-.nav-links a:hover { color: white; }
-.hero-grid { display: grid; grid-template-columns: 1.45fr .75fr; gap: 80px; align-items: center; padding: 82px 0 105px; }
-.eyebrow { margin: 0 0 16px; color: #8bd8e2; font-size: 13px; font-weight: 700; letter-spacing: .13em; }
-.eyebrow.dark { color: var(--teal); }
-h1 { margin: 0; font-size: clamp(54px, 8vw, 92px); line-height: 1; letter-spacing: -.05em; }
-.subtitle { margin: 20px 0 18px; font-size: clamp(20px, 2.6vw, 30px); font-weight: 650; color: #d7edf1; }
-.hero-copy { max-width: 680px; margin: 0; color: rgba(255,255,255,.75); font-size: 17px; }
-.hero-actions { display: flex; gap: 14px; margin-top: 32px; }
-.button { display: inline-flex; padding: 11px 20px; border: 1px solid rgba(255,255,255,.35); border-radius: 4px; font-weight: 650; font-size: 14px; }
-.button.primary { color: var(--navy-deep); background: #8edbe4; border-color: #8edbe4; }
-.button:hover { transform: translateY(-1px); }
-
-.signal-card { padding: 28px; border: 1px solid rgba(255,255,255,.22); background: rgba(8, 26, 40, .33); backdrop-filter: blur(8px); }
-.signal-label { color: rgba(255,255,255,.58); font-size: 12px; letter-spacing: .12em; }
-.chips { display: flex; flex-wrap: wrap; gap: 8px; margin: 12px 0 24px; }
-.chips span { padding: 5px 9px; color: #dff8fb; background: rgba(82, 190, 204, .18); border: 1px solid rgba(99, 205, 217, .28); font-size: 12px; }
-.signal-row { display: flex; align-items: baseline; gap: 12px; padding: 12px 0; border-top: 1px solid rgba(255,255,255,.13); }
-.signal-row strong { font-size: 24px; color: #9ce2ea; }
-.signal-row span { color: rgba(255,255,255,.74); font-size: 13px; }
-
-.section { padding: 88px 0; }
-.section.alt { background: var(--paper); }
-.section-head { max-width: 680px; margin-bottom: 38px; }
-.section-head h2 { margin: 0 0 10px; color: var(--navy); font-size: clamp(30px, 4vw, 44px); line-height: 1.2; }
-.section-head > p:last-child { margin: 0; color: var(--muted); }
-.cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
-.card { position: relative; min-height: 395px; padding: 28px; border: 1px solid var(--line); background: white; transition: transform .2s ease, box-shadow .2s ease; }
-.card.featured { border-top: 5px solid var(--teal); }
-.card:hover { transform: translateY(-4px); box-shadow: 0 16px 34px rgba(23,54,79,.11); }
-.card-number { color: #d5e1e7; font-weight: 800; font-size: 32px; line-height: 1; }
-.tag { margin: 22px 0 7px; color: var(--teal); font-size: 12px; font-weight: 750; letter-spacing: .08em; }
-.card h3 { margin: 0 0 12px; color: var(--navy); font-size: 22px; }
-.card p { margin-top: 0; color: var(--muted); font-size: 14px; }
-.card ul { display: grid; grid-template-columns: 1fr 1fr; gap: 7px 12px; padding: 0; margin: 20px 0 26px; list-style: none; color: #344552; font-size: 13px; }
-.card li::before { content: "•"; margin-right: 6px; color: var(--teal); }
-.card > a, .skill-card a { color: var(--teal); font-weight: 750; font-size: 14px; }
-
-.skill-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
-.skill-card { padding: 28px; background: white; border: 1px solid var(--line); }
-.skill-card h3 { margin: 0 0 10px; color: var(--navy); }
-.skill-card p { min-height: 78px; color: var(--muted); font-size: 14px; }
-
-.evidence-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
-.evidence-grid > div { padding: 26px; border-left: 4px solid var(--teal); background: var(--paper); }
-.evidence-grid span { color: var(--teal); font-size: 12px; font-weight: 800; letter-spacing: .1em; }
-.evidence-grid h3 { margin: 8px 0 8px; color: var(--navy); }
-.evidence-grid p { margin: 0; color: var(--muted); font-size: 14px; }
-
-footer { padding: 30px 0; color: #dbe5eb; background: var(--navy-deep); }
-.footer-row { display: flex; justify-content: space-between; align-items: center; gap: 20px; }
-.footer-row strong, .footer-row span { display: block; }
-.footer-row span { color: rgba(255,255,255,.55); font-size: 12px; }
-.footer-row a { color: #a7e0e7; font-size: 14px; }
-
-@media (max-width: 850px) {
-  .hero-grid { grid-template-columns: 1fr; gap: 38px; padding-top: 54px; }
-  .cards, .skill-grid, .evidence-grid { grid-template-columns: 1fr; }
-  .card { min-height: auto; }
-  .skill-card p { min-height: auto; }
-  .nav-links { display: none; }
-}
-@media print {
-  .hero { min-height: auto; }
-  .hero-actions, .nav-links { display: none; }
-  .section { padding: 42px 0; }
-  .card:hover { transform: none; box-shadow: none; }
-}
-
+    :root {
+      --navy: #16364f;
+      --navy-deep: #0d2639;
+      --blue: #1b7185;
+      --cyan: #92dce4;
+      --ink: #17222b;
+      --muted: #5d6973;
+      --line: #dce4e9;
+      --paper: #f5f7f8;
+      --white: #fff;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { margin: 0; color: var(--ink); background: var(--white); font-family: "Segoe UI", "Microsoft YaHei", "PingFang SC", sans-serif; line-height: 1.65; }
+    a { color: inherit; text-decoration: none; }
+    .container { width: min(1160px, calc(100% - 40px)); margin: 0 auto; }
+    .hero { min-height: 650px; color: white; background: radial-gradient(circle at 84% 18%, rgba(53, 175, 192, .32), transparent 30%), linear-gradient(135deg, var(--navy-deep), var(--navy) 58%, #225873); }
+    .nav { display: flex; justify-content: space-between; align-items: center; padding: 26px 0; }
+    .brand { font-size: 13px; font-weight: 800; letter-spacing: .18em; }
+    .nav-links { display: flex; gap: 26px; color: rgba(255,255,255,.78); font-size: 14px; }
+    .hero-grid { display: grid; grid-template-columns: 1.4fr .78fr; gap: 72px; align-items: center; padding: 70px 0 96px; }
+    .eyebrow { margin: 0 0 15px; color: #9be1e9; font-size: 13px; font-weight: 750; letter-spacing: .1em; }
+    .eyebrow.dark { color: var(--blue); }
+    h1 { margin: 0; font-size: clamp(50px, 7vw, 84px); line-height: 1.05; letter-spacing: -.045em; }
+    .subtitle { margin: 18px 0 16px; color: #d8eff2; font-size: clamp(19px, 2.4vw, 28px); font-weight: 650; }
+    .hero-copy { max-width: 690px; margin: 0; color: rgba(255,255,255,.76); font-size: 17px; }
+    .hero-actions { display: flex; gap: 13px; margin-top: 30px; }
+    .button { padding: 10px 19px; border: 1px solid rgba(255,255,255,.35); border-radius: 4px; font-size: 14px; font-weight: 700; }
+    .button.primary { color: var(--navy-deep); background: var(--cyan); border-color: var(--cyan); }
+    .stat-card { padding: 26px; border: 1px solid rgba(255,255,255,.2); background: rgba(7, 25, 39, .34); backdrop-filter: blur(8px); }
+    .stat-label { color: rgba(255,255,255,.58); font-size: 12px; letter-spacing: .1em; }
+    .chips { display: flex; flex-wrap: wrap; gap: 7px; margin: 12px 0 22px; }
+    .chips span { padding: 5px 9px; color: #e0f8fa; background: rgba(68, 178, 194, .18); border: 1px solid rgba(104, 204, 216, .28); font-size: 12px; }
+    .stat-row { display: flex; align-items: baseline; gap: 12px; padding: 12px 0; border-top: 1px solid rgba(255,255,255,.13); }
+    .stat-row strong { min-width: 42px; color: #9ce4eb; font-size: 23px; }
+    .stat-row span { color: rgba(255,255,255,.76); font-size: 13px; }
+    .section { padding: 84px 0; }
+    .section.alt { background: var(--paper); }
+    .section-head { max-width: 760px; margin-bottom: 36px; }
+    .section-head h2 { margin: 0 0 10px; color: var(--navy); font-size: clamp(31px, 4vw, 44px); line-height: 1.2; }
+    .section-head p:last-child { margin: 0; color: var(--muted); }
+    .project-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px; }
+    .project-card { display: grid; grid-template-columns: 42% 58%; min-height: 300px; overflow: hidden; background: white; border: 1px solid var(--line); }
+    .project-card img { width: 100%; height: 100%; object-fit: cover; background: #e8eef1; }
+    .project-body { padding: 24px; }
+    .project-no { color: #b7c8d1; font-weight: 800; font-size: 13px; letter-spacing: .12em; }
+    .project-body h3 { margin: 10px 0 9px; color: var(--navy); font-size: 20px; line-height: 1.35; }
+    .project-body p { margin: 0 0 14px; color: var(--muted); font-size: 13px; }
+    .tags { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 17px; }
+    .tags span { padding: 3px 7px; color: #28556b; background: #eaf4f6; font-size: 11px; }
+    .project-body a { color: var(--blue); font-weight: 750; font-size: 13px; }
+    .evidence-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; }
+    .metric { padding: 24px; background: white; border-top: 4px solid var(--blue); }
+    .metric strong { display: block; color: var(--navy); font-size: 30px; line-height: 1.1; }
+    .metric span { display: block; margin-top: 8px; color: var(--muted); font-size: 13px; }
+    .role-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+    .role { padding: 26px; background: white; border: 1px solid var(--line); }
+    .role h3 { margin: 0 0 9px; color: var(--navy); }
+    .role p { margin: 0; color: var(--muted); font-size: 14px; }
+    .note { padding: 25px 28px; border-left: 5px solid var(--blue); background: var(--paper); color: var(--muted); }
+    .note strong { color: var(--navy); }
+    footer { padding: 30px 0; color: #dce7ec; background: var(--navy-deep); }
+    .footer-row { display: flex; justify-content: space-between; align-items: center; gap: 20px; }
+    .footer-row strong, .footer-row span { display: block; }
+    .footer-row span { color: rgba(255,255,255,.52); font-size: 12px; }
+    .footer-row a { color: #a9e1e8; font-size: 14px; }
+    @media (max-width: 900px) {
+      .hero-grid, .project-grid { grid-template-columns: 1fr; }
+      .evidence-grid { grid-template-columns: repeat(2, 1fr); }
+      .role-grid { grid-template-columns: 1fr; }
+      .project-card { grid-template-columns: 1fr; }
+      .project-card img { height: 240px; }
+      .nav-links { display: none; }
+    }
   </style>
 </head>
 <body>
   <header class="hero">
     <nav class="nav container">
-      <span class="brand">ZY PORTFOLIO</span>
-      <div class="nav-links">
-        <a href="#work">项目</a>
-        <a href="#skills">能力</a>
-        <a href="#evidence">说明</a>
-      </div>
+      <span class="brand">ZY PROJECTS</span>
+      <div class="nav-links"><a href="#projects">项目</a><a href="#results">结果</a><a href="#roles">岗位对应</a></div>
     </nav>
     <div class="container hero-grid">
       <div>
-        <p class="eyebrow">网络工程本科生 · 实习求职作品集</p>
+        <p class="eyebrow">网络工程本科生 · 项目实践作品集</p>
         <h1>张艺璇</h1>
-        <p class="subtitle">软件测试 / IT 实施支持 / 数据分析助理</p>
-        <p class="hero-copy">将网络、物联网、Python 自动化和项目资料核验经历整理成可验证、可复用的岗位作品，关注流程、细节与可追溯性。</p>
-        <div class="hero-actions">
-          <a class="button primary" href="#work">查看作品</a>
-          <a class="button" href="mailto:2389369862@qq.com">联系我</a>
-        </div>
+        <p class="subtitle">Python 应用 / 网络数据 / 物联网联调 / 软件测试</p>
+        <p class="hero-copy">这里展示我实际完成或参与的四类课程项目：从二进制协议解析到异步下载，从物联网网关联调到商城功能测试。每个项目都附有实现细节、截图与报告记录的结果。</p>
+        <div class="hero-actions"><a class="button primary" href="#projects">查看四个项目</a><a class="button" href="mailto:2389369862@qq.com">联系我</a></div>
       </div>
-      <div class="signal-card">
-        <span class="signal-label">岗位关键词</span>
-        <div class="chips">
-          <span>Python 自动化</span><span>测试用例</span><span>MQTT</span><span>OpenWrt</span><span>资产台账</span><span>数据评估</span>
-        </div>
-        <div class="signal-row"><strong>3</strong><span>项目与场景复盘</span></div>
-        <div class="signal-row"><strong>2</strong><span>测试与问题记录模板</span></div>
-        <div class="signal-row"><strong>1</strong><span>可复现指标脚本</span></div>
-      </div>
+      <aside class="stat-card">
+        <span class="stat-label">项目关键词</span>
+        <div class="chips"><span>Python</span><span>pcapng</span><span>TCP 流</span><span>OpenWrt</span><span>MQTT</span><span>异步并发</span><span>软件测试</span></div>
+        <div class="stat-row"><strong>4</strong><span>课程项目与实验复盘</span></div>
+        <div class="stat-row"><strong>75</strong><span>pcapng 文件批量处理</span></div>
+        <div class="stat-row"><strong>300MB</strong><span>流式写入后的内存峰值</span></div>
+        <div class="stat-row"><strong>15</strong><span>商城功能测试记录</span></div>
+      </aside>
     </div>
   </header>
 
   <main>
-    <section id="work" class="section container">
-      <div class="section-head">
-        <p class="eyebrow dark">SELECTED WORK</p>
-        <h2>代表性作品</h2>
-        <p>从设备联调、自动化执行、数据指标和现场资料核验四个方面展示岗位基础能力。</p>
-      </div>
-      <div class="cards">
-        <article class="card featured">
-          <div class="card-number">01</div>
-          <p class="tag">软件测试 · IT 支持</p>
-          <h3>物联网网关联调与验证</h3>
-          <p>围绕 OpenWrt、腾讯云 IoT、MQTT、设备认证和串口模拟，整理论证链路、验证点和跨端联调思路。</p>
-          <ul>
-            <li>设备认证与心跳保活</li><li>本地联动规则</li><li>串口设备模拟器</li><li>小程序状态与命令链路</li>
-          </ul>
-          <a href="https://github.com/zyx914/internship-portfolio/blob/main/iot-gateway-case-study.md">查看项目复盘 →</a>
-        </article>
-        <article class="card">
-          <div class="card-number">02</div>
-          <p class="tag">软件测试 · 数据助理</p>
-          <h3>移动端自动化与数据评估</h3>
-          <p>使用 Python、MonkeyRunner 和 UIAutomator 设计自动化执行思路，并整理特征处理和多指标评估流程。</p>
-          <ul>
-            <li>动态控件与网络异常</li><li>循环操作流程</li><li>Accuracy / Macro-F1</li><li>matplotlib 结果展示</li>
-          </ul>
-          <a href="https://github.com/zyx914/internship-portfolio/blob/main/automation-data-case-study.md">查看项目复盘 →</a>
-        </article>
-        <article class="card">
-          <div class="card-number">03</div>
-          <p class="tag">IT 实施 · 资料核验</p>
-          <h3>等保测评资产核验</h3>
-          <p>复盘服务器、交换机台账核对，系统配置与账号信息采集，以及电子化录入和分类归档流程。</p>
-          <ul>
-            <li>资产字段核对</li><li>现场信息采集</li><li>资料追溯</li><li>问题记录与协作</li>
-          </ul>
-          <a href="https://github.com/zyx914/internship-portfolio/blob/main/it-support-case-study.md">查看脱敏复盘 →</a>
-        </article>
+    <section id="projects" class="section container">
+      <div class="section-head"><p class="eyebrow dark">REAL PROJECTS</p><h2>四个实际项目</h2><p>截图、数据和处理过程均来自提供的课程报告，不使用空模板代替项目经历。</p></div>
+      <div class="project-grid">
+        <article class="project-card"><img src="iot-gateway-simulator.png" alt="物联网网关模拟器"><div class="project-body"><span class="project-no">PROJECT 01 · 小组课程设计</span><h3>基于腾讯云 IoT 的智能物联网网关</h3><p>实现设备模拟、串口通信、MQTT 上报、云端控制、本地联动与小程序控制，并完成功耗和重连测试。</p><div class="tags"><span>OpenWrt</span><span>腾讯云 IoT</span><span>MQTT</span><span>串口通信</span></div><a href="https://github.com/zyx914/internship-portfolio/blob/main/project-01-iot-gateway.md">查看项目复盘 →</a></div></article>
+        <article class="project-card"><img src="network-pcapng-parser.png" alt="pcapng解析代码"><div class="project-body"><span class="project-no">PROJECT 02 · 小组课程实践</span><h3>pcapng 流量解析与 TCP 流特征数据集</h3><p>不依赖第三方解析库，直接读取二进制块、解析 IPv4/TCP、聚合双向流，并生成固定长度特征 CSV。</p><div class="tags"><span>Python</span><span>struct</span><span>IPv4/TCP</span><span>流式写入</span></div><a href="https://github.com/zyx914/internship-portfolio/blob/main/project-02-network-traffic-parser.md">查看项目复盘 →</a></div></article>
+        <article class="project-card"><img src="python-async-download.png" alt="Python异步下载代码"><div class="project-body"><span class="project-no">PROJECT 03 · 个人课程实验</span><h3>Python 异步数据采集与文件完整性校验</h3><p>结合 asyncio、aiohttp、Semaphore、aiofiles 与 MD5，实现分页、限流、分块下载、进度和 CSV 持久化。</p><div class="tags"><span>asyncio</span><span>aiohttp</span><span>MD5</span><span>CSV</span></div><a href="https://github.com/zyx914/internship-portfolio/blob/main/project-03-python-async-crawler.md">查看项目复盘 →</a></div></article>
+        <article class="project-card"><img src="flower-shop-home.png" alt="网上花店商城页面"><div class="project-body"><span class="project-no">PROJECT 04 · 个人课程项目</span><h3>网上花店商城系统的设计与实现</h3><p>完成需求、数据建模、表结构、用户购物流程、管理员后台与 15 项功能测试，并设计注册等价类矩阵。</p><div class="tags"><span>JSP/Servlet</span><span>MySQL</span><span>MVC</span><span>黑盒测试</span></div><a href="https://github.com/zyx914/internship-portfolio/blob/main/project-04-flower-shop.md">查看项目复盘 →</a></div></article>
       </div>
     </section>
 
-    <section id="skills" class="section alt">
-      <div class="container">
-        <div class="section-head">
-          <p class="eyebrow dark">ROLE FIT</p>
-          <h2>岗位能力对应</h2>
-        </div>
-        <div class="skill-grid">
-          <div class="skill-card">
-            <h3>软件测试</h3>
-            <p>测试用例设计、功能验证、异常处理、缺陷报告、回归检查、Python 自动化。</p>
-            <a href="https://github.com/zyx914/internship-portfolio/blob/main/software-testing-guide.md">测试资料 →</a>
-          </div>
-          <div class="skill-card">
-            <h3>IT 实施 / 技术支持</h3>
-            <p>IT 资产盘点、配置采集、安装部署意识、Linux、TCP/IP、Wireshark、现场协作。</p>
-            <a href="https://github.com/zyx914/internship-portfolio/blob/main/troubleshooting-runbook.md">排障手册 →</a>
-          </div>
-          <div class="skill-card">
-            <h3>数据分析助理</h3>
-            <p>自动化采集、特征处理、MySQL、matplotlib、指标计算、模型对比与结果说明。</p>
-            <a href="https://github.com/zyx914/internship-portfolio/blob/main/metrics_demo.py">指标脚本 →</a>
-          </div>
-        </div>
-      </div>
-    </section>
+    <section id="results" class="section alt"><div class="container"><div class="section-head"><p class="eyebrow dark">MEASURABLE WORK</p><h2>报告中的具体结果</h2></div><div class="evidence-grid"><div class="metric"><strong>&lt;2s</strong><span>物联网状态上报延迟</span></div><div class="metric"><strong>~1.5s</strong><span>小程序控制响应时间</span></div><div class="metric"><strong>1.8GB → 300MB</strong><span>流量解析内存峰值优化</span></div><div class="metric"><strong>50 / 8192</strong><span>并发配置 / 分块下载大小</span></div></div></div></section>
 
-    <section id="evidence" class="section container">
-      <div class="section-head">
-        <p class="eyebrow dark">EVIDENCE NOTE</p>
-        <h2>材料说明</h2>
-      </div>
-      <div class="evidence-grid">
-        <div><span>01</span><h3>项目复盘</h3><p>依据本人参与的项目职责和技术点整理。硬件、APP、云账号或团队代码受限的部分不公开展示。</p></div>
-        <div><span>02</span><h3>脱敏模板</h3><p>资产台账、问题记录与归档清单使用虚构值，不包含实习单位客户信息。</p></div>
-        <div><span>03</span><h3>合成数据</h3><p>指标演示数据为人工构造，仅用于展示计算与可视化方法，不代表原项目真实实验成绩。</p></div>
-      </div>
-    </section>
+    <section id="roles" class="section container"><div class="section-head"><p class="eyebrow dark">ROLE FIT</p><h2>项目与岗位的对应关系</h2></div><div class="role-grid"><div class="role"><h3>软件测试 / 测试助理</h3><p>网关功能联调、阈值规则、参数替换、异常重连、功耗测试；商城 15 项功能测试与 13 个注册等价类场景。</p></div><div class="role"><h3>IT 实施 / 技术支持</h3><p>OpenWrt、串口、MQTT、设备认证与重新上线；能够沿终端、网关、云平台和小程序边界排查问题。</p></div><div class="role"><h3>Python / 网络数据</h3><p>二进制协议解析、双向流聚合、特征补零、异步并发、信号量限流、流式下载、MD5 和结构化数据写入。</p></div></div></section>
+
+    <section class="section alt"><div class="container"><div class="note"><strong>真实性说明：</strong>项目 1、2 为报告中有署名的团队项目，展示报告可证实的整体设计与结果；项目 3、4 为个人课程项目。仓库不包含客户信息、账号密码、云端密钥、真实内网地址、原始 APK 或完整原始报告。</div></div></section>
   </main>
 
-  <footer>
-    <div class="container footer-row">
-      <div><strong>张艺璇</strong><span>实习作品集</span></div>
-      <a href="mailto:2389369862@qq.com">2389369862@qq.com</a>
-    </div>
-  </footer>
+  <footer><div class="container footer-row"><div><strong>张艺璇</strong><span>项目实践作品集</span></div><a href="mailto:2389369862@qq.com">2389369862@qq.com</a></div></footer>
 </body>
 </html>
